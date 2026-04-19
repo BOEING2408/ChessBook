@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+build_tmp/
+*.spec
+
+# PyInstaller output (keep dist/ for local use but not in repo)
+dist/
+build_tmp/
+
+# Test & debug scripts
+test_*.py
+debug_*.py
+
+# Batch/PowerShell build scripts (optional)
+build_out.txt
+build_err.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
